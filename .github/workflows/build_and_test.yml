@@ -157,7 +157,7 @@ jobs:
       uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
 
     - name: Download runtimes file
-      uses: Kong/gh-storage/download@29d5de7b2b87c63016daae5680aefab30812a318 # main (node24)
+      uses: Kong/gh-storage/download@9f8daa25a732cd44d5c3d77d058378be916dedc4 # main (node24)
       env:
         GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       with:
